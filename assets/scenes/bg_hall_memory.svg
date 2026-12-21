@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="hallWallMem" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#3c3329"/>
+      <stop offset="55%" stop-color="#22272a"/>
+      <stop offset="100%" stop-color="#11161a"/>
+    </radialGradient>
+    <linearGradient id="nightSkyMem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111d24"/>
+      <stop offset="100%" stop-color="#21343e"/>
+    </linearGradient>
+    <linearGradient id="tableWoodMem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e2e1d"/>
+      <stop offset="35%" stop-color="#331d12"/>
+      <stop offset="100%" stop-color="#1f110b"/>
+    </linearGradient>
+    <radialGradient id="lanternGlowMem" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d1" stop-opacity="0.92"/>
+      <stop offset="60%" stop-color="#e3cfa0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e3cfa0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sepiaPhoto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b5842"/>
+      <stop offset="100%" stop-color="#382c20"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Hall Back Wall -->
+  <rect width="1280" height="720" fill="url(#hallWallMem)"/>
+  <!-- Wainscoting & Pillars -->
+  <rect x="0" y="545" width="1280" height="175" fill="#171311"/>
+  <rect x="385" y="0" width="38" height="580" fill="#231610" stroke="#3c261a" stroke-width="2"/>
+  <rect x="1150" y="0" width="46" height="580" fill="#231610" stroke="#3c261a" stroke-width="2"/>
+  <rect x="0" y="0" width="1280" height="48" fill="#1e130e"/>
+
+  <!-- Left Open Veranda Archway Showing Eaves & THREE INTACT WHITE LANTERNS -->
+  <rect x="24" y="48" width="361" height="497" fill="url(#nightSkyMem)"/>
+  <!-- Veranda Eave Roofline -->
+  <polygon points="18,48 390,48 390,108 18,128" fill="#182024" stroke="#33434a" stroke-width="2"/>
+  <!-- Distant Pine Silhouette -->
+  <path d="M24,430 Q90,340 165,395 Q240,330 330,410 L385,440 L385,545 L24,545 Z" fill="#0d171c" opacity="0.85"/>
+  <!-- Stone Balustrade -->
+  <rect x="24" y="458" width="361" height="16" fill="#3a4549"/>
+  <rect x="24" y="474" width="361" height="71" fill="#252e33"/>
+  <g fill="#38444a">
+    <rect x="55" y="476" width="16" height="65"/><rect x="115" y="476" width="16" height="65"/>
+    <rect x="175" y="476" width="16" height="65"/><rect x="235" y="476" width="16" height="65"/>
+    <rect x="295" y="476" width="16" height="65"/><rect x="345" y="476" width="16" height="65"/>
+  </g>
+
+  <!-- Lantern 1 (Left, Intact) -->
+  <g transform="translate(86, 118)">
+    <line x1="0" y1="0" x2="0" y2="34" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="82" r="56" fill="url(#lanternGlowMem)" opacity="0.55"/>
+    <ellipse cx="0" cy="82" rx="26" ry="42" fill="#ede2c3" stroke="#857458" stroke-width="2"/>
+    <line x1="-10" y1="43" x2="-10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <line x1="10" y1="43" x2="10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <rect x="-14" y="36" width="28" height="7" fill="#2c1d15"/>
+    <rect x="-14" y="121" width="28" height="7" fill="#2c1d15"/>
+    <line x1="0" y1="128" x2="0" y2="165" stroke="#d9caa1" stroke-width="3"/>
+  </g>
+
+  <!-- Lantern 2 (MIDDLE — INTACT IN MEMORY! Diff #1 target) -->
+  <g transform="translate(204, 112)">
+    <line x1="0" y1="0" x2="0" y2="36" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="88" r="68" fill="url(#lanternGlowMem)" opacity="0.72"/>
+    <ellipse cx="0" cy="88" rx="31" ry="48" fill="#f3e9cb" stroke="#8a7859" stroke-width="2.2"/>
+    <line x1="-12" y1="43" x2="-12" y2="133" stroke="#b8a584" stroke-width="1.4"/>
+    <line x1="0" y1="40" x2="0" y2="136" stroke="#b8a584" stroke-width="1.2"/>
+    <line x1="12" y1="43" x2="12" y2="133" stroke="#b8a584" stroke-width="1.4"/>
+    <rect x="-16" y="36" width="32" height="8" fill="#2c1d15"/>
+    <rect x="-16" y="133" width="32" height="8" fill="#2c1d15"/>
+    <line x1="0" y1="141" x2="0" y2="184" stroke="#e0d0a6" stroke-width="3.5"/>
+    <ellipse cx="0" cy="186" rx="4" ry="8" fill="#d4c094"/>
+  </g>
+
+  <!-- Lantern 3 (Right, Intact) -->
+  <g transform="translate(320, 108)">
+    <line x1="0" y1="0" x2="0" y2="34" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="82" r="56" fill="url(#lanternGlowMem)" opacity="0.55"/>
+    <ellipse cx="0" cy="82" rx="26" ry="42" fill="#ede2c3" stroke="#857458" stroke-width="2"/>
+    <line x1="-10" y1="43" x2="-10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <line x1="10" y1="43" x2="10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <rect x="-14" y="36" width="28" height="7" fill="#2c1d15"/>
+    <rect x="-14" y="121" width="28" height="7" fill="#2c1d15"/>
+    <line x1="0" y1="128" x2="0" y2="165" stroke="#d9caa1" stroke-width="3"/>
+  </g>
+
+  <!-- Center Wall Molding -->
+  <rect x="455" y="88" width="665" height="340" fill="none" stroke="#473c32" stroke-width="2.5" opacity="0.55"/>
+  <!-- Left & Right Calligraphy Scrolls (Identical in both) -->
+  <g opacity="0.72">
+    <rect x="495" y="130" width="66" height="240" fill="#d8cca9" stroke="#3c261a" stroke-width="4"/>
+    <rect x="488" y="124" width="80" height="10" fill="#2a1911"/>
+    <rect x="488" y="366" width="80" height="10" fill="#2a1911"/>
+    <path d="M528,158 L528,342" stroke="#3b3126" stroke-width="3" stroke-dasharray="14 10"/>
+
+    <rect x="1012" y="130" width="66" height="240" fill="#d8cca9" stroke="#3c261a" stroke-width="4"/>
+    <rect x="1005" y="124" width="80" height="10" fill="#2a1911"/>
+    <rect x="1005" y="366" width="80" height="10" fill="#2a1911"/>
+    <path d="M1045,158 L1045,342" stroke="#3b3126" stroke-width="3" stroke-dasharray="14 10"/>
+  </g>
+
+  <!-- FAMILY PORTRAIT ON CENTER WALL — PRESENT IN MEMORY! (Diff #2 target) -->
+  <g transform="translate(652, 134)">
+    <!-- Brass Hook & Cord -->
+    <circle cx="135" cy="-14" r="5" fill="#9e7b47"/>
+    <polyline points="45,4 135,-14 225,4" fill="none" stroke="#8c714a" stroke-width="2"/>
+    <!-- Dark Wooden Frame -->
+    <rect x="0" y="0" width="270" height="214" fill="#1c110b" stroke="#61432c" stroke-width="8"/>
+    <rect x="14" y="14" width="242" height="186" fill="#dfd2b4"/>
+    <rect x="24" y="24" width="222" height="166" fill="url(#sepiaPhoto)"/>
+    <!-- Stylized Vintage Family Silhouettes inside Portrait (5 figures: Father, Qingju, Mubai, Jingcheng, Wanqiu) -->
+    <g fill="#231a12" opacity="0.88">
+      <!-- Seated Father & Qingju -->
+      <circle cx="98" cy="96" r="14"/><path d="M74,175 Q98,112 122,175 Z"/>
+      <circle cx="152" cy="98" r="13"/><path d="M132,175 Q152,115 172,175 Z"/>
+      <!-- Standing Mubai, Wanqiu, Jingcheng -->
+      <circle cx="64" cy="78" r="11"/><path d="M48,165 Q64,95 80,165 Z"/>
+      <circle cx="192" cy="82" r="11"/><path d="M176,165 Q192,98 208,165 Z"/>
+      <circle cx="222" cy="90" r="10"/><path d="M208,168 Q222,108 236,168 Z"/>
+    </g>
+    <rect x="24" y="24" width="222" height="166" fill="none" stroke="#997c52" stroke-width="2"/>
+  </g>
+
+  <!-- Long Rosewood Altar / Console Table -->
+  <g transform="translate(432, 438)">
+    <!-- Table Top -->
+    <polygon points="0,0 720,0 742,26 -22,26" fill="#543321" stroke="#754930" stroke-width="2"/>
+    <rect x="-22" y="26" width="764" height="24" fill="url(#tableWoodMem)"/>
+    <!-- Carved Apron & Legs -->
+    <rect x="10" y="50" width="32" height="210" fill="#23130c"/>
+    <rect x="678" y="50" width="32" height="210" fill="#23130c"/>
+    <rect x="42" y="50" width="636" height="32" fill="#2b1810" stroke="#472a1c" stroke-width="2"/>
+    <!-- Left Brass Censer & Candlestick (Identical in both) -->
+    <g transform="translate(80, -44)">
+      <ellipse cx="0" cy="48" rx="34" ry="8" fill="#5e4324"/>
+      <path d="M-26,46 Q-32,12 0,12 Q32,12 26,46 Z" fill="#7d5d33" stroke="#a68149" stroke-width="2"/>
+      <rect x="-42" y="20" width="16" height="12" rx="4" fill="none" stroke="#8a6839" stroke-width="3"/>
+      <rect x="26" y="20" width="16" height="12" rx="4" fill="none" stroke="#8a6839" stroke-width="3"/>
+    </g>
+    <!-- Center Blue-and-White Porcelain Vase (Identical in both) -->
+    <g transform="translate(345, -72)">
+      <ellipse cx="0" cy="76" rx="22" ry="6" fill="#2c3d4d"/>
+      <path d="M-14,74 C-32,48 -28,20 -10,12 L-12,-2 L12,-2 L10,12 C28,20 32,48 14,74 Z" fill="#cad4d6" stroke="#48637a" stroke-width="2"/>
+      <path d="M-18,36 Q0,26 18,36 M-15,52 Q0,44 15,52" fill="none" stroke="#365573" stroke-width="2.5"/>
+    </g>
+
+    <!-- RIGHT END TEA TRAY — RESTING FLAT ON TABLE IN MEMORY! (Diff #3 target) -->
+    <g transform="translate(510, -4)">
+      <!-- Flat Wooden Tea Tray -->
+      <polygon points="0,4 180,4 192,16 -12,16" fill="#3d2417" stroke="#69422c" stroke-width="2"/>
+      <rect x="-12" y="16" width="204" height="8" fill="#26150d"/>
+      <!-- Teapot -->
+      <ellipse cx="64" cy="-14" rx="28" ry="20" fill="#783526" stroke="#9e4d3a" stroke-width="2"/>
+      <path d="M90,-18 Q112,-28 108,-6" fill="none" stroke="#783526" stroke-width="5"/>
+      <path d="M36,-16 Q18,-26 22,-4" fill="none" stroke="#783526" stroke-width="5"/>
+      <ellipse cx="64" cy="-32" rx="14" ry="5" fill="#8f4332"/>
+      <circle cx="64" cy="-38" r="4" fill="#a85642"/>
+      <!-- Two Tea Cups -->
+      <path d="M120,-6 L142,-6 L138,8 L124,8 Z" fill="#d9d1bc" stroke="#7a6d56" stroke-width="1.5"/>
+      <path d="M152,-6 L174,-6 L170,8 L156,8 Z" fill="#d9d1bc" stroke="#7a6d56" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- Subtle Warm Nostalgic Tint for "Memory" -->
+  <rect width="1280" height="720" fill="#d9a86c" opacity="0.06"/>
+</svg>

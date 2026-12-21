@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640">
+  <defs>
+    <radialGradient id="fBg" cx="48%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#2c3438"/>
+      <stop offset="60%" stop-color="#172025"/>
+      <stop offset="100%" stop-color="#0c1216"/>
+    </radialGradient>
+    <radialGradient id="fSkin" cx="44%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#d8b08a"/>
+      <stop offset="65%" stop-color="#ae7f5b"/>
+      <stop offset="100%" stop-color="#6e4a34"/>
+    </radialGradient>
+    <linearGradient id="fRobe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e1d1e"/>
+      <stop offset="55%" stop-color="#2e1113"/>
+      <stop offset="100%" stop-color="#19090a"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#fBg)"/>
+  <!-- Shoulders & Burgundy Silk Mandarin Jacket (馬褂) -->
+  <path d="M40,640 C48,475 112,418 190,400 L290,400 C368,418 432,475 440,640 Z" fill="url(#fRobe)" stroke="#6b2f2d" stroke-width="3"/>
+  <!-- Mandarin Collar & Gold Frog Buttons -->
+  <path d="M182,395 Q240,425 298,395 L292,438 Q240,462 188,438 Z" fill="#210d0f" stroke="#7d4a36" stroke-width="2.5"/>
+  <line x1="240" y1="452" x2="240" y2="640" stroke="#140708" stroke-width="4"/>
+  <g stroke="#a8844c" stroke-width="3" fill="none">
+    <line x1="224" y1="490" x2="256" y2="490"/><circle cx="240" cy="490" r="4" fill="#a8844c"/>
+    <line x1="224" y1="548" x2="256" y2="548"/><circle cx="240" cy="548" r="4" fill="#a8844c"/>
+    <line x1="224" y1="606" x2="256" y2="606"/><circle cx="240" cy="606" r="4" fill="#a8844c"/>
+  </g>
+  <!-- Neck -->
+  <path d="M204,342 L276,342 L284,412 Q240,432 196,412 Z" fill="#9a6f4e"/>
+  <!-- Ears -->
+  <ellipse cx="152" cy="258" rx="16" ry="30" fill="#a47755"/>
+  <ellipse cx="328" cy="258" rx="16" ry="30" fill="#8b6142"/>
+  <!-- Head / Face -->
+  <path d="M156,225 C156,136 192,102 240,102 C288,102 324,136 324,225 C324,298 292,366 240,372 C188,366 156,298 156,225 Z" fill="url(#fSkin)"/>
+  <!-- Graying Slicked Hair -->
+  <path d="M150,218 C144,126 186,82 242,82 C298,82 336,124 330,218 C320,162 296,132 240,130 C184,132 162,162 150,218 Z" fill="#26282a"/>
+  <path d="M155,192 Q168,148 195,134 M325,192 Q312,148 285,134" fill="none" stroke="#858c91" stroke-width="6" opacity="0.65"/>
+  <!-- Forehead Worry Lines & Heavy Brows -->
+  <path d="M196,178 Q240,172 284,178 M204,190 Q240,186 276,190" fill="none" stroke="#7d563c" stroke-width="2" opacity="0.55"/>
+  <path d="M178,222 Q204,210 226,224" fill="none" stroke="#2c2a29" stroke-width="7" stroke-linecap="round"/>
+  <path d="M254,224 Q276,210 302,222" fill="none" stroke="#2c2a29" stroke-width="7" stroke-linecap="round"/>
+  <!-- Weary, Guarded Eyes -->
+  <ellipse cx="204" cy="244" rx="15" ry="7" fill="#ede4d8"/>
+  <circle cx="206" cy="244" r="5.5" fill="#1e1612"/>
+  <ellipse cx="276" cy="244" rx="15" ry="7" fill="#ede4d8"/>
+  <circle cx="274" cy="244" r="5.5" fill="#1e1612"/>
+  <path d="M188,255 Q204,264 220,255 M260,255 Q276,264 292,255" fill="none" stroke="#785138" stroke-width="2" opacity="0.6"/>
+  <!-- Nose -->
+  <path d="M240,234 L234,284 Q240,292 250,284" fill="none" stroke="#785138" stroke-width="3" stroke-linecap="round"/>
+  <!-- Graying Mustache & Trim Goatee -->
+  <path d="M198,314 Q220,298 240,306 Q260,298 282,314 Q260,318 240,313 Q220,318 198,314 Z" fill="#4f5254"/>
+  <path d="M222,346 Q240,368 258,346 Q248,374 240,376 Q232,374 222,346 Z" fill="#4a4d4f"/>
+  <!-- Stern Mouth -->
+  <path d="M214,328 Q240,322 266,328" fill="none" stroke="#5e3229" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

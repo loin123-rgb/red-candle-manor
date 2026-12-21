@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="hallWallNow" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#352f29"/>
+      <stop offset="55%" stop-color="#1e2529"/>
+      <stop offset="100%" stop-color="#0e1418"/>
+    </radialGradient>
+    <linearGradient id="nightSkyNow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1b22"/>
+      <stop offset="100%" stop-color="#1d303a"/>
+    </linearGradient>
+    <linearGradient id="tableWoodNow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e2e1d"/>
+      <stop offset="35%" stop-color="#331d12"/>
+      <stop offset="100%" stop-color="#1f110b"/>
+    </linearGradient>
+    <radialGradient id="lanternGlowNow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d1" stop-opacity="0.92"/>
+      <stop offset="60%" stop-color="#e3cfa0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e3cfa0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main Hall Back Wall (Identical geometry to Memory) -->
+  <rect width="1280" height="720" fill="url(#hallWallNow)"/>
+  <rect x="0" y="545" width="1280" height="175" fill="#171311"/>
+  <rect x="385" y="0" width="38" height="580" fill="#231610" stroke="#3c261a" stroke-width="2"/>
+  <rect x="1150" y="0" width="46" height="580" fill="#231610" stroke="#3c261a" stroke-width="2"/>
+  <rect x="0" y="0" width="1280" height="48" fill="#1e130e"/>
+
+  <!-- Left Open Veranda Archway -->
+  <rect x="24" y="48" width="361" height="497" fill="url(#nightSkyNow)"/>
+  <polygon points="18,48 390,48 390,108 18,128" fill="#182024" stroke="#33434a" stroke-width="2"/>
+  <path d="M24,430 Q90,340 165,395 Q240,330 330,410 L385,440 L385,545 L24,545 Z" fill="#0d171c" opacity="0.85"/>
+  <rect x="24" y="458" width="361" height="16" fill="#3a4549"/>
+  <rect x="24" y="474" width="361" height="71" fill="#252e33"/>
+  <g fill="#38444a">
+    <rect x="55" y="476" width="16" height="65"/><rect x="115" y="476" width="16" height="65"/>
+    <rect x="175" y="476" width="16" height="65"/><rect x="235" y="476" width="16" height="65"/>
+    <rect x="295" y="476" width="16" height="65"/><rect x="345" y="476" width="16" height="65"/>
+  </g>
+
+  <!-- Lantern 1 (Left, Intact) -->
+  <g transform="translate(86, 118)">
+    <line x1="0" y1="0" x2="0" y2="34" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="82" r="56" fill="url(#lanternGlowNow)" opacity="0.55"/>
+    <ellipse cx="0" cy="82" rx="26" ry="42" fill="#ede2c3" stroke="#857458" stroke-width="2"/>
+    <line x1="-10" y1="43" x2="-10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <line x1="10" y1="43" x2="10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <rect x="-14" y="36" width="28" height="7" fill="#2c1d15"/>
+    <rect x="-14" y="121" width="28" height="7" fill="#2c1d15"/>
+    <line x1="0" y1="128" x2="0" y2="165" stroke="#d9caa1" stroke-width="3"/>
+  </g>
+
+  <!-- DIFF #1: Lantern 2 (MIDDLE — TORN & BROKEN, TASSEL STILL INTACT!) -->
+  <g transform="translate(204, 112)">
+    <line x1="0" y1="0" x2="0" y2="36" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="88" r="46" fill="url(#lanternGlowNow)" opacity="0.32"/>
+    <!-- Torn Paper Body with Exposed Dark Gash & Hanging Ragged Strips -->
+    <path d="M-16,44 C-31,56 -32,110 -16,133 L-4,133 L-10,104 L4,96 L-8,76 L10,64 L4,44 Z" fill="#e5d9b5" stroke="#7c6b4d" stroke-width="2"/>
+    <path d="M16,44 C31,56 32,88 22,102 L12,92 L20,74 L10,62 L14,44 Z" fill="#dcd0aa" stroke="#7c6b4d" stroke-width="2"/>
+    <!-- Exposed Bamboo Ribs inside the Tear -->
+    <path d="M-12,44 Q0,88 -10,133 M6,44 Q14,88 8,133" fill="none" stroke="#69533a" stroke-width="1.6"/>
+    <!-- Dark Tear Gap -->
+    <polygon points="-6,76 14,62 24,102 10,124 -8,108" fill="#132129" opacity="0.92"/>
+    <!-- Hanging Ripped Paper Flap -->
+    <polygon points="12,98 28,118 18,128 6,112" fill="#dfd2ad" stroke="#7c6b4d" stroke-width="1.5"/>
+    <rect x="-16" y="36" width="32" height="8" fill="#2c1d15"/>
+    <rect x="-16" y="133" width="32" height="8" fill="#2c1d15"/>
+    <!-- Tassel Still Intact! -->
+    <line x1="0" y1="141" x2="0" y2="184" stroke="#e0d0a6" stroke-width="3.5"/>
+    <ellipse cx="0" cy="186" rx="4" ry="8" fill="#d4c094"/>
+  </g>
+
+  <!-- Lantern 3 (Right, Intact) -->
+  <g transform="translate(320, 108)">
+    <line x1="0" y1="0" x2="0" y2="34" stroke="#665845" stroke-width="2.5"/>
+    <circle cx="0" cy="82" r="56" fill="url(#lanternGlowNow)" opacity="0.55"/>
+    <ellipse cx="0" cy="82" rx="26" ry="42" fill="#ede2c3" stroke="#857458" stroke-width="2"/>
+    <line x1="-10" y1="43" x2="-10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <line x1="10" y1="43" x2="10" y2="121" stroke="#b5a382" stroke-width="1.2"/>
+    <rect x="-14" y="36" width="28" height="7" fill="#2c1d15"/>
+    <rect x="-14" y="121" width="28" height="7" fill="#2c1d15"/>
+    <line x1="0" y1="128" x2="0" y2="165" stroke="#d9caa1" stroke-width="3"/>
+  </g>
+
+  <!-- Center Wall Molding & Scrolls (Identical) -->
+  <rect x="455" y="88" width="665" height="340" fill="none" stroke="#473c32" stroke-width="2.5" opacity="0.55"/>
+  <g opacity="0.72">
+    <rect x="495" y="130" width="66" height="240" fill="#d8cca9" stroke="#3c261a" stroke-width="4"/>
+    <rect x="488" y="124" width="80" height="10" fill="#2a1911"/>
+    <rect x="488" y="366" width="80" height="10" fill="#2a1911"/>
+    <path d="M528,158 L528,342" stroke="#3b3126" stroke-width="3" stroke-dasharray="14 10"/>
+
+    <rect x="1012" y="130" width="66" height="240" fill="#d8cca9" stroke="#3c261a" stroke-width="4"/>
+    <rect x="1005" y="124" width="80" height="10" fill="#2a1911"/>
+    <rect x="1005" y="366" width="80" height="10" fill="#2a1911"/>
+    <path d="M1045,158 L1045,342" stroke="#3b3126" stroke-width="3" stroke-dasharray="14 10"/>
+  </g>
+
+  <!-- DIFF #2: FAMILY PORTRAIT GONE — ONLY HOOK AND FADED RECTANGULAR WALL MARK REMAIN! -->
+  <g transform="translate(652, 134)">
+    <!-- Lighter Faded Dust Mark where the Portrait Used to Hang -->
+    <rect x="0" y="0" width="270" height="214" fill="#4f483e" opacity="0.42" stroke="#696052" stroke-width="2" stroke-dasharray="8 6"/>
+    <!-- Empty Brass Nail / Hook -->
+    <circle cx="135" cy="-14" r="6" fill="#b38f55" stroke="#2e2112" stroke-width="1.5"/>
+    <path d="M135,-8 L135,2 Q135,8 140,8" fill="none" stroke="#b38f55" stroke-width="3"/>
+    <!-- Subtle plaster crack -->
+    <path d="M62,48 L78,76 L71,105" fill="none" stroke="#2c2620" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- Long Rosewood Altar / Console Table -->
+  <g transform="translate(432, 438)">
+    <polygon points="0,0 720,0 742,26 -22,26" fill="#543321" stroke="#754930" stroke-width="2"/>
+    <rect x="-22" y="26" width="764" height="24" fill="url(#tableWoodNow)"/>
+    <rect x="10" y="50" width="32" height="210" fill="#23130c"/>
+    <rect x="678" y="50" width="32" height="210" fill="#23130c"/>
+    <rect x="42" y="50" width="636" height="32" fill="#2b1810" stroke="#472a1c" stroke-width="2"/>
+    <!-- Left Brass Censer (Identical) -->
+    <g transform="translate(80, -44)">
+      <ellipse cx="0" cy="48" rx="34" ry="8" fill="#5e4324"/>
+      <path d="M-26,46 Q-32,12 0,12 Q32,12 26,46 Z" fill="#7d5d33" stroke="#a68149" stroke-width="2"/>
+      <rect x="-42" y="20" width="16" height="12" rx="4" fill="none" stroke="#8a6839" stroke-width="3"/>
+      <rect x="26" y="20" width="16" height="12" rx="4" fill="none" stroke="#8a6839" stroke-width="3"/>
+    </g>
+    <!-- Center Blue-and-White Porcelain Vase (Identical) -->
+    <g transform="translate(345, -72)">
+      <ellipse cx="0" cy="76" rx="22" ry="6" fill="#2c3d4d"/>
+      <path d="M-14,74 C-32,48 -28,20 -10,12 L-12,-2 L12,-2 L10,12 C28,20 32,48 14,74 Z" fill="#cad4d6" stroke="#48637a" stroke-width="2"/>
+      <path d="M-18,36 Q0,26 18,36 M-15,52 Q0,44 15,52" fill="none" stroke="#365573" stroke-width="2.5"/>
+    </g>
+
+    <!-- DIFF #3: RIGHT END TEA TRAY PROPPED UP BY A BLACK FRAME WITH A HEMP ROPE PEEKING OUT UNDERNEATH! -->
+    <g transform="translate(510, -4)">
+      <!-- Black Face-Down Picture Frame Propping Up the Tea Tray -->
+      <polygon points="-24,2 204,2 216,18 -36,18" fill="#121010" stroke="#423b35" stroke-width="2"/>
+      <rect x="-36" y="18" width="252" height="14" fill="#0c0b0c" stroke="#38302a" stroke-width="1.5"/>
+      <!-- Hemp Rope Sticking Out From Under the Black Frame -->
+      <path d="M-26,22 C-48,30 -56,48 -38,56 C-24,62 -6,48 6,36" fill="none" stroke="#c7a974" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-26,22 C-48,30 -56,48 -38,56 C-24,62 -6,48 6,36" fill="none" stroke="#8a6d3f" stroke-width="2" stroke-dasharray="5 4"/>
+      <!-- Raised Tea Tray Sitting on Top of Black Frame (shifted UP by 22px!) -->
+      <g transform="translate(0, -22)">
+        <polygon points="0,4 180,4 192,16 -12,16" fill="#3d2417" stroke="#69422c" stroke-width="2"/>
+        <rect x="-12" y="16" width="204" height="8" fill="#26150d"/>
+        <ellipse cx="64" cy="-14" rx="28" ry="20" fill="#783526" stroke="#9e4d3a" stroke-width="2"/>
+        <path d="M90,-18 Q112,-28 108,-6" fill="none" stroke="#783526" stroke-width="5"/>
+        <path d="M36,-16 Q18,-26 22,-4" fill="none" stroke="#783526" stroke-width="5"/>
+        <ellipse cx="64" cy="-32" rx="14" ry="5" fill="#8f4332"/>
+        <circle cx="64" cy="-38" r="4" fill="#a85642"/>
+        <path d="M120,-6 L142,-6 L138,8 L124,8 Z" fill="#d9d1bc" stroke="#7a6d56" stroke-width="1.5"/>
+        <path d="M152,-6 L174,-6 L170,8 L156,8 Z" fill="#d9d1bc" stroke="#7a6d56" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

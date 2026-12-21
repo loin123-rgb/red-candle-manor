@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="wallGlow" cx="50%" cy="62%" r="65%">
+      <stop offset="0%" stop-color="#3a1c1a"/>
+      <stop offset="52%" stop-color="#182228"/>
+      <stop offset="100%" stop-color="#090e12"/>
+    </radialGradient>
+    <radialGradient id="redLeak" cx="50%" cy="10%" r="72%">
+      <stop offset="0%" stop-color="#ff5b35" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#d62828" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#6b1015" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#12090a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="woodDoor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c2419"/>
+      <stop offset="50%" stop-color="#281710"/>
+      <stop offset="100%" stop-color="#1b0f0a"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1210"/>
+      <stop offset="100%" stop-color="#0a0c0e"/>
+    </linearGradient>
+    <filter id="oilGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feBlend mode="soft-light" in="SourceGraphic" in2="gray"/>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Corridor Walls -->
+  <rect width="1280" height="720" fill="url(#wallGlow)"/>
+  <!-- Wall Panels -->
+  <rect x="0" y="0" width="330" height="540" fill="#121c22" opacity="0.78"/>
+  <rect x="950" y="0" width="330" height="540" fill="#121c22" opacity="0.78"/>
+  <rect x="30" y="70" width="250" height="420" fill="none" stroke="#26353d" stroke-width="3" opacity="0.5"/>
+  <rect x="1000" y="70" width="250" height="420" fill="none" stroke="#26353d" stroke-width="3" opacity="0.5"/>
+
+  <!-- Floor -->
+  <polygon points="0,545 1280,545 1280,720 0,720" fill="url(#floorGrad)"/>
+  <g stroke="#2a1d19" stroke-width="2" opacity="0.45">
+    <line x1="0" y1="585" x2="1280" y2="585"/>
+    <line x1="0" y1="635" x2="1280" y2="635"/>
+    <line x1="0" y1="690" x2="1280" y2="690"/>
+    <line x1="360" y1="545" x2="180" y2="720"/>
+    <line x1="640" y1="545" x2="640" y2="720"/>
+    <line x1="920" y1="545" x2="1100" y2="720"/>
+  </g>
+
+  <!-- Door Frame -->
+  <rect x="370" y="45" width="540" height="502" fill="#160c08" stroke="#4a2d1e" stroke-width="10"/>
+  <!-- Left & Right Carved Closed Wooden Doors -->
+  <rect x="390" y="65" width="248" height="476" fill="url(#woodDoor)" stroke="#533423" stroke-width="3"/>
+  <rect x="642" y="65" width="248" height="476" fill="url(#woodDoor)" stroke="#533423" stroke-width="3"/>
+  <!-- Lattice Carvings -->
+  <g fill="none" stroke="#4c2f20" stroke-width="3">
+    <rect x="418" y="95" width="192" height="190"/>
+    <rect x="434" y="111" width="160" height="158"/>
+    <rect x="418" y="315" width="192" height="195"/>
+    <rect x="670" y="95" width="192" height="190"/>
+    <rect x="686" y="111" width="160" height="158"/>
+    <rect x="670" y="315" width="192" height="195"/>
+  </g>
+  <!-- Center Seam & Brass Rings -->
+  <line x1="640" y1="65" x2="640" y2="545" stroke="#090504" stroke-width="5"/>
+  <circle cx="614" cy="310" r="14" fill="none" stroke="#9e7b47" stroke-width="4"/>
+  <circle cx="666" cy="310" r="14" fill="none" stroke="#9e7b47" stroke-width="4"/>
+  <circle cx="614" cy="303" r="4" fill="#c7a063"/>
+  <circle cx="666" cy="303" r="4" fill="#c7a063"/>
+
+  <!-- Faded Traditional Red Paper Diamond with Stylized Double-Happiness -->
+  <g transform="translate(640, 212)">
+    <polygon points="0,-78 78,0 0,78 -78,0" fill="#7d1b1d" stroke="#a6302d" stroke-width="2" opacity="0.88"/>
+    <polygon points="0,-68 68,0 0,68 -68,0" fill="none" stroke="#c85c48" stroke-width="1.5" opacity="0.5"/>
+    <!-- Stylized geometric Xi motif -->
+    <g stroke="#e0b27c" stroke-width="4.5" stroke-linecap="square" fill="none" opacity="0.72">
+      <line x1="-30" y1="-26" x2="-6" y2="-26"/><line x1="6" y1="-26" x2="30" y2="-26"/>
+      <line x1="-18" y1="-38" x2="-18" y2="-10"/><line x1="18" y1="-38" x2="18" y2="-10"/>
+      <line x1="-36" y1="-10" x2="36" y2="-10"/>
+      <rect x="-26" y="-2" width="16" height="12"/><rect x="10" y="-2" width="16" height="12"/>
+      <line x1="-36" y1="18" x2="36" y2="18"/>
+      <rect x="-26" y="24" width="16" height="12"/><rect x="10" y="24" width="16" height="12"/>
+    </g>
+  </g>
+
+  <!-- Crimson Candlelight Glow Leaking Beneath Closed Door -->
+  <ellipse cx="640" cy="566" rx="340" ry="96" fill="url(#redLeak)"/>
+  <rect x="392" y="541" width="496" height="9" rx="3" fill="#ff7448" filter="url(#softGlow)"/>
+  <rect x="405" y="543" width="470" height="4" fill="#ffd29d" opacity="0.9"/>
+
+  <!-- Small Folded Cream Paper Note Sliding Out Beneath Door -->
+  <g transform="translate(606, 547) rotate(-4)">
+    <polygon points="0,0 92,0 106,54 -10,54" fill="#e8dcc0" stroke="#9e8762" stroke-width="2"/>
+    <line x1="8" y1="16" x2="80" y2="16" stroke="#856e4d" stroke-width="1.5" opacity="0.55"/>
+    <line x1="12" y1="29" x2="74" y2="29" stroke="#856e4d" stroke-width="1.5" opacity="0.55"/>
+    <line x1="56" y1="42" x2="86" y2="42" stroke="#6b2520" stroke-width="2" opacity="0.65"/>
+  </g>
+
+  <!-- Side Table on Right with Meal Tray & Delivery Record -->
+  <g transform="translate(970, 355)">
+    <rect x="0" y="0" width="215" height="18" rx="3" fill="#2d1a12" stroke="#4d3122" stroke-width="2"/>
+    <rect x="18" y="18" width="14" height="178" fill="#20120c"/>
+    <rect x="182" y="18" width="14" height="178" fill="#20120c"/>
+    <rect x="32" y="110" width="150" height="10" fill="#26160f"/>
+    <!-- Wooden Meal Tray -->
+    <polygon points="18,-10 198,-10 186,2 30,2" fill="#462b1c" stroke="#6b442d" stroke-width="2"/>
+    <!-- Porcelain Bowl with Lid -->
+    <ellipse cx="78" cy="-22" rx="28" ry="12" fill="#c7d0cc" stroke="#6d7a76" stroke-width="2"/>
+    <path d="M50,-22 Q78,2 106,-22 Z" fill="#9ea9a4"/>
+    <ellipse cx="78" cy="-28" rx="18" ry="6" fill="#dce3e0"/>
+    <!-- Folded Meal Delivery Record Ledger -->
+    <polygon points="118,-16 178,-22 188,-6 126,0" fill="#d9cca8" stroke="#7d6946" stroke-width="1.5"/>
+    <line x1="132" y1="-12" x2="170" y2="-16" stroke="#473b29" stroke-width="1.5"/>
+    <line x1="136" y1="-6" x2="174" y2="-10" stroke="#473b29" stroke-width="1.5"/>
+  </g>
+
+  <!-- Hanging Dim White Lantern Top Left -->
+  <g transform="translate(170, 0)">
+    <line x1="0" y1="0" x2="0" y2="75" stroke="#5c4b39" stroke-width="3"/>
+    <ellipse cx="0" cy="128" rx="36" ry="52" fill="#e5d9b5" opacity="0.22" filter="url(#softGlow)"/>
+    <ellipse cx="0" cy="128" rx="26" ry="44" fill="#d8cca8" stroke="#6c5a43" stroke-width="2"/>
+    <rect x="-14" y="80" width="28" height="8" fill="#2a1d15"/>
+    <rect x="-14" y="168" width="28" height="8" fill="#2a1d15"/>
+    <line x1="0" y1="176" x2="0" y2="215" stroke="#c9bc95" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Vignette Overlay -->
+  <rect width="1280" height="720" fill="none" stroke="#05080a" stroke-width="64" opacity="0.65" filter="url(#oilGrain)"/>
+</svg>
