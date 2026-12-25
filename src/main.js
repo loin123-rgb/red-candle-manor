@@ -14,6 +14,12 @@ import { AdBridge } from './ad_bridge.js';
 import { PuzzleManager } from './puzzles.js';
 import { AtmosphereFX } from './fx.js';
 import { iconSvg } from './icons.js';
+import { MemoryRoomUI } from '../memory/memory_room.js';
+import {
+  loadMemoryProgress,
+  saveMemoryProgress,
+  mergeMemoryProgress,
+} from '../memory/memory_engine.js';
 
 const SAVE_KEY = 'red_candle_manor_case1_v2';
 
@@ -22,6 +28,10 @@ class ManorGame {
     this.puzzles = new PuzzleManager(this);
     this.fx = new AtmosphereFX(document.getElementById('fxCanvas'));
     this.state = this.createInitialState();
+    this.memoryRoom = new MemoryRoomUI(
+      () => this.getMemoryRoomState(),
+      () => this.getMemoryProgress()
+    );
     this.dialogueQueue = [];
     this.dialogueCallback = null;
     this.currentLine = null;
@@ -151,6 +161,55 @@ class ManorGame {
     try { localStorage.removeItem(SAVE_KEY); } catch {}
   }
 
+  // 唯讀取得回憶室查詢用狀態：封面開啟時唯讀解析現有存檔，絕不寫入或覆蓋原存檔
+  getMemoryRoomState() {
+    if (this.state.phase === 'title') {
+      try {
+        const raw = localStorage.getItem(SAVE_KEY) || localStorage.getItem('red_candle_manor_case1_v1');
+        if (!raw) return this.state;
+        const d = JSON.parse(raw);
+        return {
+          phase: 'title',
+          location: d.location || 'courtyard',
+          unlockedLocations: new Set(d.unlockedLocations || ['courtyard', 'hall', 'bridal']),
+          visitedRooms: new Set(d.visitedRooms || ['courtyard', 'bridal']),
+          evidence: new Set(d.evidence || []),
+          items: new Set(d.items || []),
+          observations: new Set(d.observations || []),
+          flags: new Set(d.flags || []),
+          cellarClues: new Set(d.cellarClues || []),
+          stages: {
+            s2: d.stages?.s2 || 'open',
+            s3: d.stages?.s3 || 'open',
+            s4: d.stages?.s4 || 'open',
+            s4Bonus: d.stages?.s4Bonus || 'open',
+            s5: d.stages?.s5 || 'open',
+          },
+          endingReached: this.state.endingReached,
+        };
+      } catch {
+        return this.state;
+      }
+    }
+    return this.state;
+  }
+
+  getMemoryProgress() {
+    try {
+      return loadMemoryProgress(localStorage);
+    } catch {
+      return null;
+    }
+  }
+
+  persistMemoryProgress() {
+    try {
+      const existing = loadMemoryProgress(localStorage);
+      const merged = mergeMemoryProgress(existing, this.state);
+      saveMemoryProgress(merged, localStorage);
+    } catch {}
+  }
+
   checkContinueButton() {
     const btn = document.getElementById('btnContinue');
     if (!btn) return;
@@ -180,6 +239,8 @@ class ManorGame {
       }
     };
     document.getElementById('btnHowTo').onclick = () => { SoundEngine.click(); this.openHowToModal(); };
+    document.getElementById('btnTitleMemory')?.addEventListener('click', () => { SoundEngine.click(); this.memoryRoom.open(); });
+    document.getElementById('btnMemoryRoom')?.addEventListener('click', () => { SoundEngine.click(); this.memoryRoom.open(); });
     document.getElementById('btnBag').onclick = () => { SoundEngine.click(); this.openEvidenceModal(); };
     document.getElementById('btnCodex').onclick = () => { SoundEngine.click(); this.openCodexModal(); };
     document.getElementById('btnHint').onclick = () => { SoundEngine.click(); this.openHintModal(); };
@@ -1411,6 +1472,8 @@ class ManorGame {
   }
 
   renderEndingCard(isGood) {
+    this.state.endingReached = isGood ? 'good' : 'bad';
+    this.persistMemoryProgress();
     document.getElementById('gameScreen').classList.add('hidden');
     const screen = document.getElementById('endingScreen');
     screen.classList.remove('hidden');
@@ -1436,6 +1499,7 @@ class ManorGame {
         </div>
         <div class="btn-row ending-actions">
           ${!isGood ? `<button class="btn-ad" id="endAdRetry">${iconSvg('film', 'ico-sm')} 觀看獎勵廣告補考（回到對質前補查）</button>` : ''}
+          <button class="btn-secondary" id="endMemoryRoom">進入回憶室</button>
           <button class="btn-primary" id="endReplay">從序章重玩一輪</button>
           <button class="btn-secondary" id="endTitle">返回封面</button>
         </div>
@@ -1456,6 +1520,7 @@ class ManorGame {
         }
       };
     }
+    screen.querySelector('#endMemoryRoom').onclick = () => { SoundEngine.click(); this.memoryRoom.open(); };
     screen.querySelector('#endReplay').onclick = () => { SoundEngine.click(); this.clearSave(); this.startNewGame(); };
     screen.querySelector('#endTitle').onclick = () => { SoundEngine.click(); SoundEngine.startAmbient('title'); this.renderTitleScreen(); };
   }

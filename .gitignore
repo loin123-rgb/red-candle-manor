@@ -1,6 +1,7 @@
-# 排除劇透設計文件與配音表（避免公開測試時外洩真相）
+# 排除劇透設計文件、交接檔與配音表（避免公開測試時外洩真相）
 設計文件-*.md
 配音對白總表.md
+專案交接*.md
 
 # 排除本機 Windows 測試腳本與暫存檔
 local-server.ps1
@@ -8,3 +9,7 @@ local-server.ps1
 _qa_*.html
 .DS_Store
 Thumbs.db
+
+# 排除內部總監驗收包與美術待審草稿
+總監驗收/
+assets/review/

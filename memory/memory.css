@@ -1,0 +1,413 @@
+/* 《紅燭白燈洋房》正式遊戲回憶室樣式（隔離前綴 .mr-） */
+
+.mr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background: rgba(5, 8, 12, 0.94);
+  backdrop-filter: blur(8px);
+  color: #ede6d6;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mr-overlay.hidden {
+  display: none !important;
+}
+
+.mr-shell {
+  width: 100%;
+  max-width: 1120px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 18px clamp(12px, 3vw, 24px) 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mr-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(180deg, rgba(16, 24, 32, 0.96), rgba(10, 16, 22, 0.94));
+  border: 1px solid rgba(212, 175, 106, 0.38);
+  border-radius: 12px;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.mr-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mr-title {
+  margin: 0;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: clamp(19px, 2.6vw, 24px);
+  letter-spacing: 0.14em;
+  color: #f8eed9;
+}
+
+.mr-subtitle {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #98aab2;
+}
+
+.mr-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mr-progress-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #e2c282;
+  border: 1px solid rgba(212, 175, 106, 0.34);
+  background: rgba(20, 30, 38, 0.85);
+}
+
+.mr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 106, 0.4);
+  background: rgba(20, 32, 40, 0.92);
+  color: #ede6d6;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.mr-btn:hover:not(:disabled) {
+  background: rgba(34, 52, 64, 0.96);
+  border-color: #e2c282;
+}
+
+.mr-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.mr-btn-primary {
+  background: linear-gradient(135deg, #a62b22, #731814);
+  border-color: rgba(235, 185, 115, 0.58);
+  color: #faf0dc;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-weight: 700;
+}
+
+.mr-btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #c2352b, #8a1f19);
+}
+
+.mr-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.mr-tab {
+  padding: 7px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 106, 0.25);
+  background: rgba(14, 22, 28, 0.85);
+  color: #98aab2;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.mr-tab.active {
+  color: #f8eed9;
+  border-color: #e2c282;
+  background: rgba(42, 34, 24, 0.92);
+}
+
+.mr-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mr-chapter {
+  margin-bottom: 18px;
+}
+
+.mr-chapter-title {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  color: #e2c282;
+  border-bottom: 1px solid rgba(212, 175, 106, 0.22);
+}
+
+.mr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.mr-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background: rgba(16, 25, 32, 0.92);
+  border: 1px solid rgba(212, 175, 106, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+  color: #ede6d6;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.16s ease;
+}
+
+.mr-card:hover:not(.locked) {
+  transform: translateY(-2px);
+  border-color: #e2c282;
+}
+
+.mr-card.locked {
+  background: rgba(10, 15, 20, 0.8);
+  border-color: rgba(212, 175, 106, 0.14);
+  cursor: default;
+  opacity: 0.78;
+}
+
+.mr-card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: radial-gradient(circle at center, #18222c 0%, #090d12 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.mr-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mr-card-thumb-empty {
+  font-size: 12px;
+  color: #7c8d96;
+  letter-spacing: 0.08em;
+}
+
+.mr-card-meta {
+  padding: 10px 12px;
+}
+
+.mr-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.mr-card-num {
+  font-family: "Noto Serif TC", serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e2c282;
+}
+
+.mr-card-badge {
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 106, 0.3);
+  color: #b8c7ce;
+}
+
+.mr-card-name {
+  font-family: "Noto Serif TC", serif;
+  font-size: 15px;
+  color: #f6ecd7;
+  margin: 0 0 4px;
+}
+
+.mr-card-hint {
+  font-size: 11.5px;
+  color: #8f9fa8;
+  margin: 0;
+}
+
+/* ===================== PLAYER ===================== */
+.mr-player {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  background: #040608;
+  color: #f2ead8;
+  display: flex;
+  flex-direction: column;
+}
+
+.mr-player.hidden {
+  display: none !important;
+}
+
+.mr-player-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(180deg, rgba(8, 12, 16, 0.94), rgba(8, 12, 16, 0));
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.mr-player-title {
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(14px, 2.2vw, 17px);
+  color: #e2c282;
+  letter-spacing: 0.08em;
+}
+
+.mr-player-progress {
+  font-size: 12px;
+  color: #b8c7ce;
+}
+
+.mr-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #040608;
+}
+
+.mr-stage-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.mr-stage-img.fx-faded {
+  filter: sepia(0.38) brightness(0.76) contrast(0.92);
+}
+
+.mr-stage-dark {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, #11161c 0%, #030406 72%);
+}
+
+/* 14-02 瓶籤遊戲文字疊加（原圖不修改） */
+.mr-label-overlay {
+  position: absolute;
+  top: 14%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 18px;
+  background: rgba(242, 232, 208, 0.94);
+  color: #241914;
+  border: 1px solid #8c6a3a;
+  border-radius: 4px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+  font-family: "Kaiti TC", "DFKai-SB", "BiauKai", "Noto Serif TC", serif;
+  font-size: clamp(16px, 2.8vw, 24px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.mr-player-sub {
+  padding: 14px clamp(14px, 4vw, 32px) 10px;
+  background: linear-gradient(0deg, rgba(6, 9, 12, 0.96), rgba(6, 9, 12, 0.78));
+  border-top: 1px solid rgba(212, 175, 106, 0.18);
+  text-align: center;
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.mr-sub-speaker {
+  font-size: 12px;
+  color: #e2c282;
+  letter-spacing: 0.12em;
+}
+
+.mr-sub-text {
+  margin: 0 auto;
+  max-width: 780px;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: clamp(15px, 2.2vw, 18px);
+  line-height: 1.7;
+  color: #f6efe0;
+}
+
+.mr-player-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 14px 16px;
+  background: rgba(6, 9, 12, 0.96);
+  flex-shrink: 0;
+}
+
+.mr-player-bar {
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.mr-player-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #b83026, #e2c282);
+  width: 0%;
+  transition: width 0.2s ease;
+}
+
+@media (max-width: 640px) {
+  .mr-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .mr-header {
+    padding: 12px;
+  }
+  .mr-card-name {
+    font-size: 13.5px;
+  }
+  .mr-card-hint {
+    font-size: 10.5px;
+  }
+}
